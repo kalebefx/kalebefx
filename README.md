@@ -11,7 +11,7 @@ Primeiro resolvo o problema. Depois escrevo o código.
 ## O que estou construindo
 
 <p align="center">
-<a href="https://github.com/kalebefx/orion"><img src="assets/orion.svg" width="400" alt="Orion: organiza a semana pelos atributos que você quer evoluir. Back-end em Java 21 e Spring Boot, escrito à mão."></a>
+<a href="https://github.com/kalebefx/orion"><img src="assets/orion.svg" width="400" alt="Orion: organiza a semana pelos atributos que você quer evoluir. Meu projeto para aprender back-end, em Java 21 e Spring Boot."></a>
 <a href="https://github.com/kalebefx/appFinanceiro"><img src="assets/financeiro.svg" width="400" alt="App Financeiro: responde se uma compra cabe no mês, com um agente de IA no chat. Sou o PO."></a>
 <a href="https://github.com/kalebefx/front-salao"><img src="assets/salao.svg" width="400" alt="Sistema do Salão: agenda, caixa e estoque para um salão de beleza. Primeiro freela, em dupla."></a>
 <a href="https://github.com/kalebefx/constancia"><img src="assets/constancia.svg" width="400" alt="Constância: painel e wallpaper que mostram o dia de quem programa. Projeto open source."></a>
@@ -21,7 +21,7 @@ Primeiro resolvo o problema. Depois escrevo o código.
 <summary><b>Mais sobre cada um</b></summary>
 
 - **[Orion](https://github.com/kalebefx/orion):** a API tem login com JWT, dados isolados por usuário e mais de 100 testes. São 17 sprints semanais, com requisitos e regras de negócio documentados.
-- **[App Financeiro](https://github.com/kalebefx/appFinanceiro):** a IA conversa e lança os dados, mas quem faz a conta é sempre o código. Boa parte do código é escrita com IA; eu decido o produto e acompanho a estrutura.
+- **[App Financeiro](https://github.com/kalebefx/appFinanceiro):** a IA conversa e lança os dados, mas quem faz a conta é sempre o código. Sou o PO: decido o produto e acompanho a estrutura.
 - **Sistema do Salão:** fiz o back-end em Java, em dupla com o [Rafael](https://github.com/rafael-anjos). O código é privado, por ser de cliente. O cartão leva à [página pública do salão](https://github.com/kalebefx/front-salao).
 - **[Constância](https://github.com/kalebefx/constancia):** roda só no computador de quem usa, sem login e sem nuvem. Tem mais de 360 testes.
 
@@ -33,7 +33,7 @@ Primeiro resolvo o problema. Depois escrevo o código.
 
 <img src="assets/stack-openjdk.svg" height="36" alt="Java 21"> <img src="assets/stack-springboot.svg" height="36" alt="Spring Boot"> <img src="assets/stack-springsecurity.svg" height="36" alt="Spring Security"> <img src="assets/stack-hibernate.svg" height="36" alt="JPA e Hibernate"> <img src="assets/stack-postgresql.svg" height="36" alt="PostgreSQL"> <img src="assets/stack-flyway.svg" height="36" alt="Flyway"> <img src="assets/stack-junit5.svg" height="36" alt="JUnit 5"> <img src="assets/stack-apachemaven.svg" height="36" alt="Maven"> <img src="assets/stack-git.svg" height="36" alt="Git">
 
-**Nos projetos em equipe e com IA**
+**Em outros projetos**
 
 <img src="assets/stack-typescript.svg" height="36" alt="TypeScript"> <img src="assets/stack-nodedotjs.svg" height="36" alt="Node.js"> <img src="assets/stack-react.svg" height="36" alt="React"> <img src="assets/stack-angular.svg" height="36" alt="Angular"> <img src="assets/stack-githubactions.svg" height="36" alt="GitHub Actions">
 

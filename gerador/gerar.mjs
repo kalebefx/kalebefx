@@ -99,7 +99,7 @@ const cenas = {
 };
 
 const PROJETOS = [
-  { id: 'orion', nome: 'Orion', linhas: ['Organiza a semana pelos atributos', 'que você quer evoluir.'], papel: 'Back-end escrito à mão por mim', stack: 'Java 21 · Spring Boot · JWT · PostgreSQL' },
+  { id: 'orion', nome: 'Orion', linhas: ['Organiza a semana pelos atributos', 'que você quer evoluir.'], papel: 'Meu projeto para aprender back-end', stack: 'Java 21 · Spring Boot · JWT · PostgreSQL' },
   { id: 'financeiro', nome: 'App Financeiro', linhas: ['Responde “isso cabe?” mês a mês,', 'com um agente de IA no chat.'], papel: 'Sou o PO: decido e acompanho', stack: 'TypeScript · Node.js · React · SQLite' },
   { id: 'salao', nome: 'Sistema do Salão', linhas: ['Agenda, caixa e estoque para um', 'salão de beleza de verdade.'], papel: 'Meu 1º freela, em dupla: back-end', stack: 'Java 21 · Spring Boot · Angular' },
   { id: 'constancia', nome: 'Constância', linhas: ['Painel e wallpaper que mostram', 'o dia de quem programa.'], papel: 'Meu projeto open source', stack: 'Node.js · JavaScript · SSE' },
